@@ -1,0 +1,2028 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Warisa | Portfolio</title>
+    <link rel="icon" href="images/title.jpg" />
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- CLASSIC TYPOGRAPHY -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Lora:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              "accent-orange": "#e85d04",
+              "accent-blue": "#0077cc",
+              "light-bg": "#f5f7fa",
+              "text-dark": "#1a2233",
+              "text-mid": "#4a5568",
+              "text-light": "#8a9bb5",
+            },
+            fontFamily: {
+              heading: ["Playfair Display", "serif"],
+              body: ["Lora", "serif"],
+              mono: ["IBM Plex Mono", "monospace"],
+            },
+            keyframes: {
+              "name-color-pulse": {
+                "0%, 40%": { color: "#e85d04" },
+                "50%, 90%": { color: "#0077cc" },
+                "100%": { color: "#e85d04" },
+              },
+              "ticker-scroll": {
+                "0%": { transform: "translateX(0)" },
+                "100%": { transform: "translateX(-50%)" },
+              },
+              blink: {
+                "0%, 100%": { opacity: "1" },
+                "50%": { opacity: "0" },
+              },
+            },
+            animation: {
+              "name-pulse": "name-color-pulse 6s ease-in-out infinite",
+              ticker: "ticker-scroll 25s linear infinite",
+              blink: "blink .7s infinite",
+            },
+            clipPath: {
+              parallelogram:
+                "polygon(10px 0%, 100% 0%, calc(100% - 10px) 100%, 0% 100%)",
+              "parallelogram-sm":
+                "polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%)",
+              "corner-cut":
+                "polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 0 100%)",
+              "corner-cut-sm":
+                "polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%)",
+              hexagon:
+                "polygon(12px 0%, 100% 0%, calc(100% - 12px) 100%, 0% 100%)",
+              social:
+                "polygon(6px 0%, 100% 0%, calc(100% - 6px) 100%, 0% 100%)",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+
+  <body class="font-body bg-light-bg text-text-dark">
+    <div id="cursor"></div>
+    <div id="cursor-ring"></div>
+
+    <!-- NAV -->
+    <nav
+      class="fixed top-0 w-full z-[100] backdrop-blur-xl bg-[rgba(245,247,250,0.92)] border-b border-[rgba(0,119,204,0.18)] px-10 py-4 flex items-center justify-between shadow-[0_1px_20px_rgba(0,119,204,0.07)]"
+    >
+      <div
+        class="font-heading text-[1.4rem] font-black tracking-[0.18em] flex items-center gap-[0.05em] select-none"
+      >
+        <span class="text-accent-orange">W</span
+        ><span class="text-accent-blue">A</span
+        ><span class="text-accent-orange">R</span>
+      </div>
+      <div class="flex gap-6">
+        <a
+          href="#about"
+          class="nav-link-item font-mono text-[0.8rem] tracking-[0.12em] text-text-mid no-underline uppercase transition-colors duration-300 hover:text-accent-blue"
+          >About</a
+        >
+        <a
+          href="#skills"
+          class="nav-link-item font-mono text-[0.8rem] tracking-[0.12em] text-text-mid no-underline uppercase transition-colors duration-300 hover:text-accent-blue"
+          >Skills</a
+        >
+        <a
+          href="#achievements"
+          class="nav-link-item font-mono text-[0.8rem] tracking-[0.12em] text-text-mid no-underline uppercase transition-colors duration-300 hover:text-accent-blue"
+          >Certificate</a
+        >
+        <a
+          href="#experience"
+          class="nav-link-item font-mono text-[0.8rem] tracking-[0.12em] text-text-mid no-underline uppercase transition-colors duration-300 hover:text-accent-blue"
+          >Experience</a
+        >
+        <a
+          href="#hobbies"
+          class="nav-link-item font-mono text-[0.8rem] tracking-[0.12em] text-text-mid no-underline uppercase transition-colors duration-300 hover:text-accent-blue"
+          >Hobbies</a
+        >
+        <a
+          href="#works"
+          class="nav-link-item font-mono text-[0.8rem] tracking-[0.12em] text-text-mid no-underline uppercase transition-colors duration-300 hover:text-accent-blue"
+          >Works</a
+        >
+      </div>
+      <a
+        href="#contact"
+        class="btn-hire font-mono text-[0.8rem] tracking-[0.15em] px-[1.4rem] py-[0.6rem] text-accent-orange bg-transparent border-none uppercase cursor-none transition-colors duration-300 no-underline inline-block hover:text-accent-blue"
+        >Hire Me</a
+      >
+    </nav>
+
+    <!-- HERO -->
+    <section
+      id="hero"
+      class="relative z-[2] min-h-screen flex items-center px-[8vw] pt-20 overflow-hidden"
+      style="contain: layout style"
+    >
+      <div class="side-text">Developer</div>
+
+      <div class="flex-1 pl-12">
+        <h1
+          class="font-orbitron text-[clamp(2.8rem,6vw,5rem)] font-black leading-[1.1] text-text-dark"
+        >
+          Hi, I am<br />
+          <span
+            class="name-pulse inline-block"
+            style="will-change: color; transform: translateZ(0)"
+            >Warisa Ahmed</span
+          >
+        </h1>
+        <div
+          class="flex items-center gap-[0.6rem] mt-[0.8rem] mb-6 min-h-[1.4rem]"
+        >
+          <span
+            class="font-mono text-[0.72rem] text-text-light tracking-[0.1em] whitespace-nowrap"
+            >currently exploring →</span
+          >
+          <span
+            id="typed-hero"
+            class="font-mono text-[0.85rem] text-accent-orange font-bold min-w-[120px] inline-block"
+          ></span>
+          <span
+            class="blink-cursor inline-block w-[2px] h-[0.85em] bg-accent-blue align-middle flex-shrink-0"
+          ></span>
+        </div>
+        <p
+          class="font-mono text-[0.9rem] text-text-mid mt-[1.2rem] mb-[0.5rem] leading-[1.7] max-w-[420px]"
+        >
+          Building cool stuff with code, food &amp; creativity
+        </p>
+        <div class="flex gap-4 flex-wrap mt-6">
+          <a
+            href="Warisa CV 2026.pdf"
+            download="Warisa_Ahmed_CV.pdf"
+            class="clip-parallelogram font-mono text-[0.8rem] tracking-[0.15em] px-[1.8rem] py-[0.75rem] bg-accent-orange text-white font-bold border-none cursor-none uppercase no-underline inline-block transition-all duration-300 hover:bg-accent-blue hover:shadow-[0_4px_20px_rgba(0,119,204,0.25)]"
+          >
+            <i class="fas fa-download"></i> &nbsp;Download CV
+          </a>
+          <a
+            href="https://www.google.com/maps?q=Chawkbazar,+Chittagong,+Bangladesh"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="clip-parallelogram font-mono text-[0.8rem] tracking-[0.15em] px-[1.8rem] py-[0.75rem] border-[1.5px] border-[#ccd5e0] text-text-mid bg-transparent cursor-none uppercase no-underline inline-block transition-all duration-300 hover:border-accent-blue hover:text-accent-blue hover:shadow-[0_4px_16px_rgba(0,119,204,0.12)]"
+          >
+            <i class="fas fa-map-marker-alt"></i> &nbsp;Contact Me
+          </a>
+        </div>
+      </div>
+
+      <div
+        id="hero-visual"
+        class="w-[480px] h-[480px] flex-shrink-0 relative flex items-center justify-center"
+      >
+        <div class="hero-bg-image">
+          <img src="images/overlay.jpg" alt="" />
+        </div>
+        <div
+          class="relative z-[2] w-[260px] h-[260px] rounded-full border-2 border-accent-blue shadow-[0_0_40px_rgba(0,119,204,.15),0_0_80px_rgba(0,119,204,.05)] overflow-hidden flex items-center justify-center bg-[rgba(240,245,255,0.9)]"
+        >
+          <div class="relative w-full h-full flex items-center justify-center">
+            <img
+              src="images/wa.jpg"
+              alt="Warisa Ahmed"
+              class="w-full h-full object-cover object-top rounded-full block"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ticker -->
+    <div
+      class="overflow-hidden border-t border-b border-[rgba(0,119,204,0.18)] bg-[rgba(0,119,204,0.04)] py-[0.6rem] mt-16 relative z-[2]"
+    >
+      <div class="ticker-anim flex gap-16 whitespace-nowrap">
+        <span
+          class="font-mono text-[0.7rem] tracking-[0.3em] text-[#9aafcc] uppercase"
+          >JavaScript</span
+        ><span class="text-accent-orange font-mono text-[0.7rem]">◆</span>
+        <span
+          class="font-mono text-[0.7rem] tracking-[0.3em] text-[#9aafcc] uppercase"
+          >React</span
+        ><span class="text-accent-orange font-mono text-[0.7rem]">◆</span>
+        <span
+          class="font-mono text-[0.7rem] tracking-[0.3em] text-[#9aafcc] uppercase"
+          >Node.js</span
+        ><span class="text-accent-orange font-mono text-[0.7rem]">◆</span>
+        <span
+          class="font-mono text-[0.7rem] tracking-[0.3em] text-[#9aafcc] uppercase"
+          >Python</span
+        ><span class="text-accent-orange font-mono text-[0.7rem]">◆</span>
+        <span
+          class="font-mono text-[0.7rem] tracking-[0.3em] text-[#9aafcc] uppercase"
+          >Machine Learning</span
+        ><span class="text-accent-orange font-mono text-[0.7rem]">◆</span>
+        <span
+          class="font-mono text-[0.7rem] tracking-[0.3em] text-[#9aafcc] uppercase"
+          >MongoDB</span
+        ><span class="text-accent-orange font-mono text-[0.7rem]">◆</span>
+        <span
+          class="font-mono text-[0.7rem] tracking-[0.3em] text-[#9aafcc] uppercase"
+          >Tailwind CSS</span
+        ><span class="text-accent-orange font-mono text-[0.7rem]">◆</span>
+        <span
+          class="font-mono text-[0.7rem] tracking-[0.3em] text-[#9aafcc] uppercase"
+          >TypeScript</span
+        ><span class="text-accent-orange font-mono text-[0.7rem]">◆</span>
+        <span
+          class="font-mono text-[0.7rem] tracking-[0.3em] text-[#9aafcc] uppercase"
+          >Mobile Dev</span
+        ><span class="text-accent-orange font-mono text-[0.7rem]">◆</span>
+        <span
+          class="font-mono text-[0.7rem] tracking-[0.3em] text-[#9aafcc] uppercase"
+          >Daisy UI</span
+        ><span class="text-accent-orange font-mono text-[0.7rem]">◆</span>
+        <span
+          class="font-mono text-[0.7rem] tracking-[0.3em] text-[#9aafcc] uppercase"
+          >JavaScript</span
+        ><span class="text-accent-orange font-mono text-[0.7rem]">◆</span>
+        <span
+          class="font-mono text-[0.7rem] tracking-[0.3em] text-[#9aafcc] uppercase"
+          >React</span
+        ><span class="text-accent-orange font-mono text-[0.7rem]">◆</span>
+        <span
+          class="font-mono text-[0.7rem] tracking-[0.3em] text-[#9aafcc] uppercase"
+          >Node.js</span
+        ><span class="text-accent-orange font-mono text-[0.7rem]">◆</span>
+        <span
+          class="font-mono text-[0.7rem] tracking-[0.3em] text-[#9aafcc] uppercase"
+          >Python</span
+        ><span class="text-accent-orange font-mono text-[0.7rem]">◆</span>
+        <span
+          class="font-mono text-[0.7rem] tracking-[0.3em] text-[#9aafcc] uppercase"
+          >Machine Learning</span
+        ><span class="text-accent-orange font-mono text-[0.7rem]">◆</span>
+        <span
+          class="font-mono text-[0.7rem] tracking-[0.3em] text-[#9aafcc] uppercase"
+          >MongoDB</span
+        ><span class="text-accent-orange font-mono text-[0.7rem]">◆</span>
+        <span
+          class="font-mono text-[0.7rem] tracking-[0.3em] text-[#9aafcc] uppercase"
+          >Tailwind CSS</span
+        ><span class="text-accent-orange font-mono text-[0.7rem]">◆</span>
+        <span
+          class="font-mono text-[0.7rem] tracking-[0.3em] text-[#9aafcc] uppercase"
+          >TypeScript</span
+        ><span class="text-accent-orange font-mono text-[0.7rem]">◆</span>
+        <span
+          class="font-mono text-[0.7rem] tracking-[0.3em] text-[#9aafcc] uppercase"
+          >Mobile Dev</span
+        ><span class="text-accent-orange font-mono text-[0.7rem]">◆</span>
+        <span
+          class="font-mono text-[0.7rem] tracking-[0.3em] text-[#9aafcc] uppercase"
+          >Daisy UI</span
+        ><span class="text-accent-orange font-mono text-[0.7rem]">◆</span>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about" class="relative z-[2] px-[8vw] py-24">
+      <div
+        class="font-mono text-[0.7rem] tracking-[0.4em] text-accent-blue uppercase mb-2"
+      ></div>
+      <div
+        class="font-heading text-[clamp(1.8rem,3.5vw,2.8rem)] font-bold text-text-dark mb-2 reveal"
+      >
+        Who Am I
+      </div>
+      <div class="section-line"></div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+        <div class="reveal">
+          <p class="text-[0.95rem] leading-[1.9] text-text-mid">
+            Hey, I'm Warisa. 5th semester CSE student at IIUC, trying to get
+            better at coding every single day. I work with C, C++, Python, and
+            SQL — nothing fancy, just getting things done. Right now, I'm really
+            into Game Dev and Machine Learning. When I'm not studying, I'm
+            probably taking photos, reading something random, or thinking about
+            my next project. I don't believe in perfect code — just code that
+            works and makes sense.
+          </p>
+          <div class="flex flex-col gap-[0.8rem] mt-8">
+            <div class="flex gap-4 items-baseline font-mono text-[0.8rem]">
+              <span class="text-text-light min-w-[90px]">Name</span
+              ><span class="text-text-dark">Warisa Ahmed</span>
+            </div>
+            <div class="flex gap-4 items-baseline font-mono text-[0.8rem]">
+              <span class="text-text-light min-w-[90px]">Email</span
+              ><span class="text-text-dark">c241449@ugrad.iiuc.ac.bd</span>
+            </div>
+            <div class="flex gap-4 items-baseline font-mono text-[0.8rem]">
+              <span class="text-text-light min-w-[90px]">University</span
+              ><span class="text-text-dark">IIUC — CSE</span>
+            </div>
+            <div class="flex gap-4 items-baseline font-mono text-[0.8rem]">
+              <span class="text-text-light min-w-[90px]">From</span
+              ><span class="text-text-dark">Chittagong, Bangladesh</span>
+            </div>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-6 reveal">
+          <div
+            class="glass border border-[rgba(0,119,204,0.18)] p-6 clip-hexagon shadow-[0_2px_16px_rgba(0,119,204,0.06)] transition-all duration-300 hover:border-accent-blue hover:shadow-[0_4px_24px_rgba(0,119,204,0.12)]"
+          >
+            <div class="font-heading text-[2rem] font-black text-accent-orange">
+              2+
+            </div>
+            <div
+              class="font-mono text-[0.7rem] tracking-[0.15em] text-text-light uppercase mt-1"
+            >
+              Years Coding
+            </div>
+          </div>
+          <div
+            class="glass border border-[rgba(0,119,204,0.18)] p-6 clip-hexagon shadow-[0_2px_16px_rgba(0,119,204,0.06)] transition-all duration-300 hover:border-accent-blue hover:shadow-[0_4px_24px_rgba(0,119,204,0.12)]"
+          >
+            <div class="font-heading text-[2rem] font-black text-accent-orange">
+              11+
+            </div>
+            <div
+              class="font-mono text-[0.7rem] tracking-[0.15em] text-text-light uppercase mt-1"
+            >
+              Projects Built
+            </div>
+          </div>
+          <div
+            class="glass border border-[rgba(0,119,204,0.18)] p-6 clip-hexagon shadow-[0_2px_16px_rgba(0,119,204,0.06)] transition-all duration-300 hover:border-accent-blue hover:shadow-[0_4px_24px_rgba(0,119,204,0.12)]"
+          >
+            <div class="font-heading text-[2rem] font-black text-accent-orange">
+              5+
+            </div>
+            <div
+              class="font-mono text-[0.7rem] tracking-[0.15em] text-text-light uppercase mt-1"
+            >
+              Hackathons
+            </div>
+          </div>
+          <div
+            class="glass border border-[rgba(0,119,204,0.18)] p-6 clip-hexagon shadow-[0_2px_16px_rgba(0,119,204,0.06)] transition-all duration-300 hover:border-accent-blue hover:shadow-[0_4px_24px_rgba(0,119,204,0.12)]"
+          >
+            <div class="font-heading text-[2rem] font-black text-accent-orange">
+              4+
+            </div>
+            <div
+              class="font-mono text-[0.7rem] tracking-[0.15em] text-text-light uppercase mt-1"
+            >
+              Teams Led
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section
+      id="skills"
+      class="relative z-[2] px-[8vw] py-24 bg-[rgba(0,119,204,0.025)]"
+    >
+      <div
+        class="font-mono text-[0.7rem] tracking-[0.4em] text-accent-blue uppercase mb-2"
+      ></div>
+      <div
+        class="font-heading text-[clamp(1.8rem,3.5vw,2.8rem)] font-bold text-text-dark mb-2 reveal"
+      >
+        My Skills
+      </div>
+      <div class="section-line"></div>
+      <p
+        class="reveal text-text-mid text-[0.9rem] max-w-[600px] mb-12 leading-[1.8]"
+      >
+        A growing stack built through coursework, projects, and self-driven
+        learning.
+      </p>
+      <div class="grid grid-cols-[repeat(auto-fill,minmax(220px,1fr))] gap-6">
+        <div
+          class="skill-card reveal glass border border-[rgba(232,93,4,0.15)] p-6 clip-corner-cut cursor-none shadow-[0_2px_12px_rgba(232,93,4,0.05)]"
+        >
+          <div
+            class="skill-icon text-[2rem] mb-4 text-accent-blue transition-colors duration-300"
+          >
+            <i class="fab fa-js-square"></i>
+          </div>
+          <h3 class="font-heading text-[0.9rem] font-bold text-text-dark mb-2">
+            JavaScript
+          </h3>
+          <p class="text-[0.75rem] text-text-mid leading-[1.5]">
+            Modern ES2024+, DOM manipulation, interactive web experiences.
+          </p>
+        </div>
+        <div
+          class="skill-card reveal glass border border-[rgba(232,93,4,0.15)] p-6 clip-corner-cut cursor-none shadow-[0_2px_12px_rgba(232,93,4,0.05)]"
+        >
+          <div
+            class="skill-icon text-[2rem] mb-4 text-accent-blue transition-colors duration-300"
+          >
+            <i class="fab fa-react"></i>
+          </div>
+          <h3 class="font-heading text-[0.9rem] font-bold text-text-dark mb-2">
+            React
+          </h3>
+          <p class="text-[0.75rem] text-text-mid leading-[1.5]">
+            Component architectures, hooks, Context API, SPA experiences.
+          </p>
+        </div>
+        <div
+          class="skill-card reveal glass border border-[rgba(232,93,4,0.15)] p-6 clip-corner-cut cursor-none shadow-[0_2px_12px_rgba(232,93,4,0.05)]"
+        >
+          <div
+            class="skill-icon text-[2rem] mb-4 text-accent-blue transition-colors duration-300"
+          >
+            <i class="fab fa-python"></i>
+          </div>
+          <h3 class="font-heading text-[0.9rem] font-bold text-text-dark mb-2">
+            Python &amp; ML
+          </h3>
+          <p class="text-[0.75rem] text-text-mid leading-[1.5]">
+            scikit-learn pipelines, model evaluation, feature engineering.
+          </p>
+        </div>
+        <div
+          class="skill-card reveal glass border border-[rgba(232,93,4,0.15)] p-6 clip-corner-cut cursor-none shadow-[0_2px_12px_rgba(232,93,4,0.05)]"
+        >
+          <div
+            class="skill-icon text-[2rem] mb-4 text-accent-blue transition-colors duration-300"
+          >
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <h3 class="font-heading text-[0.9rem] font-bold text-text-dark mb-2">
+            Mobile Dev
+          </h3>
+          <p class="text-[0.75rem] text-text-mid leading-[1.5]">
+            Cross-platform mobile development with clean UI patterns.
+          </p>
+        </div>
+        <div
+          class="skill-card reveal glass border border-[rgba(232,93,4,0.15)] p-6 clip-corner-cut cursor-none shadow-[0_2px_12px_rgba(232,93,4,0.05)]"
+        >
+          <div
+            class="skill-icon text-[2rem] mb-4 text-accent-blue transition-colors duration-300"
+          >
+            <i class="fas fa-database"></i>
+          </div>
+          <h3 class="font-heading text-[0.9rem] font-bold text-text-dark mb-2">
+            Data Structures
+          </h3>
+          <p class="text-[0.75rem] text-text-mid leading-[1.5]">
+            Algorithms, complexity analysis, system design patterns.
+          </p>
+        </div>
+        <div
+          class="skill-card reveal glass border border-[rgba(232,93,4,0.15)] p-6 clip-corner-cut cursor-none shadow-[0_2px_12px_rgba(232,93,4,0.05)]"
+        >
+          <div
+            class="skill-icon text-[2rem] mb-4 text-accent-blue transition-colors duration-300"
+          >
+            <i class="fab fa-microsoft"></i>
+          </div>
+          <h3 class="font-heading text-[0.9rem] font-bold text-text-dark mb-2">
+            MS Office Suite
+          </h3>
+          <p class="text-[0.75rem] text-text-mid leading-[1.5]">
+            Word, Excel, PowerPoint — documentation, reports, presentations.
+          </p>
+        </div>
+        <div
+          class="skill-card reveal glass border border-[rgba(232,93,4,0.15)] p-6 clip-corner-cut cursor-none shadow-[0_2px_12px_rgba(232,93,4,0.05)]"
+        >
+          <div
+            class="skill-icon text-[2rem] mb-4 text-accent-blue transition-colors duration-300"
+          >
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <h3 class="font-heading text-[0.9rem] font-bold text-text-dark mb-2">
+            Spreadsheets
+          </h3>
+          <p class="text-[0.75rem] text-text-mid leading-[1.5]">
+            Excel formulas, pivot tables, data analysis, and visualization.
+          </p>
+        </div>
+        <div
+          class="skill-card reveal glass border border-[rgba(232,93,4,0.15)] p-6 clip-corner-cut cursor-none shadow-[0_2px_12px_rgba(232,93,4,0.05)]"
+        >
+          <div
+            class="skill-icon text-[2rem] mb-4 text-accent-blue transition-colors duration-300"
+          >
+            <i class="fas fa-paintbrush"></i>
+          </div>
+          <h3 class="font-heading text-[0.9rem] font-bold text-text-dark mb-2">
+            Canva
+          </h3>
+          <p class="text-[0.75rem] text-text-mid leading-[1.5]">
+            Designing presentations, social media graphics, and branding
+            materials.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS & CERTIFICATIONS -->
+    <section
+      id="achievements"
+      class="relative z-[2] px-[8vw] py-24 bg-[rgba(0,119,204,0.03)]"
+    >
+      <div
+        class="font-mono text-[0.7rem] tracking-[0.4em] text-accent-blue uppercase mb-2"
+      ></div>
+      <div
+        class="font-heading text-[clamp(1.8rem,3.5vw,2.8rem)] font-bold text-text-dark mb-2 reveal"
+      >
+        Achievements &amp; Certifications
+      </div>
+      <div
+        class="font-mono text-[0.85rem] tracking-[0.1em] text-text-light mb-4 reveal"
+      >
+        Milestones, credentials &amp; skill enhancements.
+      </div>
+      <div class="section-line"></div>
+
+      <div class="cert-flow">
+        <!-- cert 0 -->
+        <div
+          class="flow-block flex flex-row-reverse items-center justify-between mb-16 reveal"
+        >
+          <div
+            class="cert-img flow-half w-[42%] rounded-2xl overflow-hidden transition-transform duration-300"
+          >
+            <img
+              src="images/cert0.jpeg"
+              alt="IEEE EPIC Certificate"
+              class="w-full block"
+            />
+          </div>
+          <div
+            class="flow-half w-[42%] glass p-6 rounded-xl border border-[rgba(0,119,204,0.2)] transition-all duration-300 relative hover:-translate-y-1 hover:shadow-[0_10px_25px_rgba(0,119,204,0.15)]"
+          >
+            <span
+              class="absolute -top-2.5 right-4 text-[0.65rem] bg-accent-orange text-white px-2 py-0.5 rounded font-mono"
+              >IEEE</span
+            >
+            <h3 class="font-heading font-bold mb-1">
+              Engineering Professional & Industrial Conference
+            </h3>
+            <p class="text-[0.8rem] text-accent-blue mb-4 font-mono">
+              IEEE EPIC 2026 • IEEE IIUC Student Branch
+            </p>
+            <ul class="pl-4 list-disc">
+              <li class="text-[0.85rem] mb-1">
+                <strong>What I Learned:</strong> AI's impact across industries,
+                career readiness strategies.
+              </li>
+              <li class="text-[0.85rem] mb-1">
+                <strong>Importance:</strong> Exposure to professional IEEE
+                community and industry experts.
+              </li>
+              <li class="text-[0.85rem] mb-1">
+                <strong>Future Scope:</strong> IEEE membership, research,
+                industry networking.
+              </li>
+            </ul>
+            <a
+              href="images/EPIC.pdf"
+              class="inline-flex items-center gap-2 mt-4 px-4 py-2 bg-gradient-to-br from-accent-orange to-[#c94d00] text-white rounded-full text-[0.85rem] font-medium transition-all duration-300 no-underline hover:-translate-y-0.5 hover:shadow-[0_5px_15px_rgba(0,119,204,0.3)]"
+              target="_blank"
+              >📄 View Certificate</a
+            >
+          </div>
+        </div>
+        <!-- cert 1 -->
+        <div class="flow-block flex items-center justify-between mb-16 reveal">
+          <div
+            class="cert-img flow-half w-[42%] rounded-2xl overflow-hidden transition-transform duration-300"
+          >
+            <img
+              src="images/cert1.jpg"
+              alt="IEEE ComSoc Certificate"
+              class="w-full block"
+            />
+          </div>
+          <div
+            class="flow-half w-[42%] glass p-6 rounded-xl border border-[rgba(0,119,204,0.2)] transition-all duration-300 relative hover:-translate-y-1 hover:shadow-[0_10px_25px_rgba(0,119,204,0.15)]"
+          >
+            <span
+              class="absolute -top-2.5 right-4 text-[0.65rem] bg-accent-orange text-white px-2 py-0.5 rounded font-mono"
+              >IEEE ComSoc</span
+            >
+            <h3 class="font-heading font-bold mb-1">
+              O-RAN Architecture &amp; RIC
+            </h3>
+            <p class="text-[0.8rem] text-accent-blue mb-4 font-mono">
+              IEEE Communications Society • 27 March 2026
+            </p>
+            <ul class="pl-4 list-disc">
+              <li class="text-[0.85rem] mb-1">
+                <strong>What I Learned:</strong> Open RAN architecture, RAN
+                Intelligent Controller (RIC) functionalities.
+              </li>
+              <li class="text-[0.85rem] mb-1">
+                <strong>Importance:</strong> Foundational for 5G/6G telecom
+                innovation.
+              </li>
+              <li class="text-[0.85rem] mb-1">
+                <strong>Future Scope:</strong> Telecom R&amp;D, radio access
+                network optimization.
+              </li>
+            </ul>
+            <a
+              href="images/2026 Webinar Certificate Template.pdf"
+              class="inline-flex items-center gap-2 mt-4 px-4 py-2 bg-gradient-to-br from-accent-orange to-[#c94d00] text-white rounded-full text-[0.85rem] font-medium transition-all duration-300 no-underline hover:-translate-y-0.5 hover:shadow-[0_5px_15px_rgba(232,93,4,0.3)]"
+              target="_blank"
+              >📄 View Certificate</a
+            >
+          </div>
+        </div>
+
+        <!-- cert 2 -->
+        <div
+          class="flow-block flex flex-row-reverse items-center justify-between mb-16 reveal"
+        >
+          <div
+            class="cert-img flow-half w-[42%] rounded-2xl overflow-hidden transition-transform duration-300"
+          >
+            <img
+              src="images/cert2.jpg"
+              alt="Hult Prize Certificate"
+              class="w-full block"
+            />
+          </div>
+          <div
+            class="flow-half w-[42%] glass p-6 rounded-xl border border-[rgba(0,119,204,0.2)] transition-all duration-300 relative hover:-translate-y-1 hover:shadow-[0_10px_25px_rgba(0,119,204,0.15)]"
+          >
+            <span
+              class="absolute -top-2.5 right-4 text-[0.65rem] bg-accent-orange text-white px-2 py-0.5 rounded font-mono"
+              >Hult Prize</span
+            >
+            <h3 class="font-heading font-bold mb-1">
+              Communication Skills for Global Scholarships
+            </h3>
+            <p class="text-[0.8rem] text-accent-blue mb-4 font-mono">
+              ELP by EDUMIG • 16 February 2026
+            </p>
+            <ul class="pl-4 list-disc">
+              <li class="text-[0.85rem] mb-1">
+                <strong>What I Learned:</strong> Scholarship essay writing,
+                interview techniques.
+              </li>
+              <li class="text-[0.85rem] mb-1">
+                <strong>Importance:</strong> Critical for securing fully-funded
+                scholarships.
+              </li>
+              <li class="text-[0.85rem] mb-1">
+                <strong>Future Scope:</strong> International higher education,
+                leadership roles.
+              </li>
+            </ul>
+            <a
+              href="images/Female All Hult Certificate.pdf"
+              class="inline-flex items-center gap-2 mt-4 px-4 py-2 bg-gradient-to-br from-accent-orange to-[#c94d00] text-white rounded-full text-[0.85rem] font-medium transition-all duration-300 no-underline hover:-translate-y-0.5 hover:shadow-[0_5px_15px_rgba(232,93,4,0.3)]"
+              target="_blank"
+              >📄 View Certificate</a
+            >
+          </div>
+        </div>
+
+        <!-- cert 3 -->
+        <div class="flow-block flex items-center justify-between mb-16 reveal">
+          <div
+            class="cert-img flow-half w-[42%] rounded-2xl overflow-hidden transition-transform duration-300"
+          >
+            <img
+              src="images/cert3.jpeg"
+              alt="IIUC Tech Fest Certificate"
+              class="w-full block"
+            />
+          </div>
+          <div
+            class="flow-half w-[42%] glass p-6 rounded-xl border border-[rgba(0,119,204,0.2)] transition-all duration-300 relative hover:-translate-y-1 hover:shadow-[0_10px_25px_rgba(0,119,204,0.15)]"
+          >
+            <span
+              class="absolute -top-2.5 right-4 text-[0.65rem] bg-accent-orange text-white px-2 py-0.5 rounded font-mono"
+              >IIUC Tech Fest</span
+            >
+            <h3 class="font-heading font-bold mb-1">
+              Deep Learning in Biomedical Image Analysis
+            </h3>
+            <p class="text-[0.8rem] text-accent-blue mb-4 font-mono">
+              IEEE Computer Society IIUC SBC • 2025
+            </p>
+            <ul class="pl-4 list-disc">
+              <li class="text-[0.85rem] mb-1">
+                <strong>What I Learned:</strong> CNN architectures (U-Net,
+                ResNet), medical image segmentation.
+              </li>
+              <li class="text-[0.85rem] mb-1">
+                <strong>Importance:</strong> AI in healthcare transforming
+                diagnostics.
+              </li>
+              <li class="text-[0.85rem] mb-1">
+                <strong>Future Scope:</strong> Medical AI engineer,
+                bioinformatics research.
+              </li>
+            </ul>
+            <a
+              href="images/Deep Learning in Biomedical.pdf"
+              class="inline-flex items-center gap-2 mt-4 px-4 py-2 bg-gradient-to-br from-accent-orange to-[#c94d00] text-white rounded-full text-[0.85rem] font-medium transition-all duration-300 no-underline hover:-translate-y-0.5 hover:shadow-[0_5px_15px_rgba(232,93,4,0.3)]"
+              target="_blank"
+              >📄 View Certificate</a
+            >
+          </div>
+        </div>
+
+        <!-- cert 4 -->
+        <div
+          class="flow-block flex flex-row-reverse items-center justify-between mb-16 reveal"
+        >
+          <div
+            class="cert-img flow-half w-[42%] rounded-2xl overflow-hidden transition-transform duration-300"
+          >
+            <img
+              src="images/cert4.jpeg"
+              alt="Ethical Hacking Certificate"
+              class="w-full block"
+            />
+          </div>
+          <div
+            class="flow-half w-[42%] glass p-6 rounded-xl border border-[rgba(0,119,204,0.2)] transition-all duration-300 relative hover:-translate-y-1 hover:shadow-[0_10px_25px_rgba(0,119,204,0.15)]"
+          >
+            <span
+              class="absolute -top-2.5 right-4 text-[0.65rem] bg-accent-orange text-white px-2 py-0.5 rounded font-mono"
+              >Computer Club</span
+            >
+            <h3 class="font-heading font-bold mb-1">
+              Ethical Hacking &amp; Capture The Flag (CTF)
+            </h3>
+            <p class="text-[0.8rem] text-accent-blue mb-4 font-mono">
+              IIUC Computer Club - Female Chapter • 15 November 2025
+            </p>
+            <ul class="pl-4 list-disc">
+              <li class="text-[0.85rem] mb-1">
+                <strong>What I Learned:</strong> Penetration testing basics,
+                cryptography challenges.
+              </li>
+              <li class="text-[0.85rem] mb-1">
+                <strong>Importance:</strong> Cybersecurity is critical for
+                protecting data.
+              </li>
+              <li class="text-[0.85rem] mb-1">
+                <strong>Future Scope:</strong> Security analyst, bug bounty
+                hunter.
+              </li>
+            </ul>
+            <a
+              href="images/Ethical Hacking.pdf"
+              class="inline-flex items-center gap-2 mt-4 px-4 py-2 bg-gradient-to-br from-accent-orange to-[#c94d00] text-white rounded-full text-[0.85rem] font-medium transition-all duration-300 no-underline hover:-translate-y-0.5 hover:shadow-[0_5px_15px_rgba(232,93,4,0.3)]"
+              target="_blank"
+              >📄 View Certificate</a
+            >
+          </div>
+        </div>
+
+        <!-- cert 5 -->
+        <div class="flow-block flex items-center justify-between mb-16 reveal">
+          <div
+            class="cert-img flow-half w-[42%] rounded-2xl overflow-hidden transition-transform duration-300"
+          >
+            <img
+              src="images/cert5.jpeg"
+              alt="ZOZONE Certificate"
+              class="w-full block"
+            />
+          </div>
+          <div
+            class="flow-half w-[42%] glass p-6 rounded-xl border border-[rgba(0,119,204,0.2)] transition-all duration-300 relative hover:-translate-y-1 hover:shadow-[0_10px_25px_rgba(0,119,204,0.15)]"
+          >
+            <span
+              class="absolute -top-2.5 right-4 text-[0.65rem] bg-accent-orange text-white px-2 py-0.5 rounded font-mono"
+              >Skill Zone</span
+            >
+            <h3 class="font-heading font-bold mb-1">Emerging Digital Skills</h3>
+            <p class="text-[0.8rem] text-accent-blue mb-4 font-mono">
+              ZOZONE Learn Today • 03 September 2025
+            </p>
+            <ul class="pl-4 list-disc">
+              <li class="text-[0.85rem] mb-1">
+                <strong>What I Learned:</strong> Digital transformation trends,
+                cloud computing basics.
+              </li>
+              <li class="text-[0.85rem] mb-1">
+                <strong>Importance:</strong> Essential for Industry 4.0.
+              </li>
+              <li class="text-[0.85rem] mb-1">
+                <strong>Future Scope:</strong> Digital marketing, IT consulting.
+              </li>
+            </ul>
+            <a
+              href="images/EMERGING DIGITAL SKILLS.pdf"
+              class="inline-flex items-center gap-2 mt-4 px-4 py-2 bg-gradient-to-br from-accent-orange to-[#c94d00] text-white rounded-full text-[0.85rem] font-medium transition-all duration-300 no-underline hover:-translate-y-0.5 hover:shadow-[0_5px_15px_rgba(232,93,4,0.3)]"
+              target="_blank"
+              >📄 View Certificate</a
+            >
+          </div>
+        </div>
+
+        <!-- cert 6 -->
+        <div
+          class="flow-block flex flex-row-reverse items-center justify-between mb-16 reveal"
+        >
+          <div
+            class="cert-img flow-half w-[42%] rounded-2xl overflow-hidden transition-transform duration-300"
+          >
+            <img
+              src="images/cert6.jpeg"
+              alt="IEEE DevOps Certificate"
+              class="w-full block"
+            />
+          </div>
+          <div
+            class="flow-half w-[42%] glass p-6 rounded-xl border border-[rgba(0,119,204,0.2)] transition-all duration-300 relative hover:-translate-y-1 hover:shadow-[0_10px_25px_rgba(0,119,204,0.15)]"
+          >
+            <span
+              class="absolute -top-2.5 right-4 text-[0.65rem] bg-accent-orange text-white px-2 py-0.5 rounded font-mono"
+              >IEEE Computer Society</span
+            >
+            <h3 class="font-heading font-bold mb-1">
+              Dev &amp; DevOps Roadmap
+            </h3>
+            <p class="text-[0.8rem] text-accent-blue mb-4 font-mono">
+              IEEE CS IIUC Student Branch Chapter • 4 May 2024
+            </p>
+            <ul class="pl-4 list-disc">
+              <li class="text-[0.85rem] mb-1">
+                <strong>What I Learned:</strong> CI/CD pipelines, Docker,
+                Kubernetes.
+              </li>
+              <li class="text-[0.85rem] mb-1">
+                <strong>Importance:</strong> DevOps accelerates software
+                delivery.
+              </li>
+              <li class="text-[0.85rem] mb-1">
+                <strong>Future Scope:</strong> DevOps engineer, cloud architect.
+              </li>
+            </ul>
+            <a
+              href="images/Dev & DevOps.pdf"
+              class="inline-flex items-center gap-2 mt-4 px-4 py-2 bg-gradient-to-br from-accent-orange to-[#c94d00] text-white rounded-full text-[0.85rem] font-medium transition-all duration-300 no-underline hover:-translate-y-0.5 hover:shadow-[0_5px_15px_rgba(232,93,4,0.3)]"
+              target="_blank"
+              >📄 View Certificate</a
+            >
+          </div>
+        </div>
+
+        <!-- cert 7 -->
+        <div class="flow-block flex items-center justify-between mb-16 reveal">
+          <div
+            class="cert-img flow-half w-[42%] rounded-2xl overflow-hidden transition-transform duration-300"
+          >
+            <img
+              src="images/cert7.jpg"
+              alt="Phitron C++ Certificate"
+              class="w-full block"
+            />
+          </div>
+          <div
+            class="flow-half w-[42%] glass p-6 rounded-xl border border-[rgba(0,119,204,0.2)] transition-all duration-300 relative hover:-translate-y-1 hover:shadow-[0_10px_25px_rgba(0,119,204,0.15)]"
+          >
+            <span
+              class="absolute -top-2.5 right-4 text-[0.65rem] bg-accent-orange text-white px-2 py-0.5 rounded font-mono"
+              >ICPC</span
+            >
+            <h3 class="font-heading font-bold mb-1">
+              C++ Programming Bootcamp
+            </h3>
+            <p class="text-[0.8rem] text-accent-blue mb-4 font-mono">
+              Phitron • Programming Hero
+            </p>
+            <ul class="pl-4 list-disc">
+              <li class="text-[0.85rem] mb-1">
+                <strong>What I Learned:</strong> OOP, data structures, STL,
+                competitive programming.
+              </li>
+              <li class="text-[0.85rem] mb-1">
+                <strong>Importance:</strong> C++ is backbone of system software.
+              </li>
+              <li class="text-[0.85rem] mb-1">
+                <strong>Future Scope:</strong> Software engineer, game
+                developer.
+              </li>
+            </ul>
+            <a
+              href="images/C++-Certificate_Data Set 195.pdf"
+              class="inline-flex items-center gap-2 mt-4 px-4 py-2 bg-gradient-to-br from-accent-orange to-[#c94d00] text-white rounded-full text-[0.85rem] font-medium transition-all duration-300 no-underline hover:-translate-y-0.5 hover:shadow-[0_5px_15px_rgba(232,93,4,0.3)]"
+              target="_blank"
+              >📄 View Certificate</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section
+      id="experience"
+      class="relative z-[2] px-[8vw] py-24 bg-[rgba(232,93,4,0.02)]"
+    >
+      <div
+        class="font-mono text-[0.7rem] tracking-[0.4em] text-accent-blue uppercase mb-2"
+      ></div>
+      <div
+        class="font-heading text-[clamp(1.8rem,3.5vw,2.8rem)] font-bold text-text-dark mb-2 reveal"
+      >
+        Experience &amp; Leadership
+      </div>
+      <div
+        class="font-mono text-[0.85rem] tracking-[0.1em] text-text-light mb-4 reveal"
+      >
+        Professional, volunteering, and community impact.
+      </div>
+      <div class="section-line"></div>
+      <div class="flex flex-col gap-6">
+        <div class="reveal flex gap-5 items-start">
+          <div
+            class="flex-shrink-0 w-14 h-14 rounded-xl overflow-hidden bg-[#f8f9fa] flex items-center justify-center shadow-[0_2px_8px_rgba(0,0,0,0.08)] transition-all duration-200 hover:scale-[1.02] hover:shadow-[0_4px_12px_rgba(0,119,204,0.15)]"
+          >
+            <img
+              src="images/cc.jpg"
+              alt="IIUC Computer Club Logo"
+              class="w-full h-full object-contain p-2"
+            />
+          </div>
+          <div class="flex-1">
+            <div
+              class="font-heading text-[0.85rem] font-bold text-text-dark mb-0.5"
+            >
+              Executive
+            </div>
+            <div
+              class="font-mono text-[0.72rem] text-accent-blue tracking-[0.1em] mb-1"
+            >
+              IIUC Computer Club
+            </div>
+            <div class="font-mono text-[0.7rem] text-text-light mb-3">
+              Jan 2024 – Present · 2 yrs 5 mos
+            </div>
+            <ul class="list-none p-0">
+              <li
+                class="text-[0.82rem] text-text-mid leading-[1.5] pl-5 relative mb-1 before:content-['▸'] before:absolute before:left-0 before:text-accent-orange before:text-[0.75rem]"
+              >
+                Science and Technology
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="reveal flex gap-5 items-start">
+          <div
+            class="flex-shrink-0 w-14 h-14 rounded-xl overflow-hidden bg-[#f8f9fa] flex items-center justify-center shadow-[0_2px_8px_rgba(0,0,0,0.08)] transition-all duration-200 hover:scale-[1.02] hover:shadow-[0_4px_12px_rgba(0,119,204,0.15)]"
+          >
+            <img
+              src="images/ieee computer society.jpg"
+              alt="IEEE Computer Society Logo"
+              class="w-full h-full object-contain p-2"
+            />
+          </div>
+          <div class="flex-1">
+            <div
+              class="font-heading text-[0.85rem] font-bold text-text-dark mb-0.5"
+            >
+              Executive
+            </div>
+            <div
+              class="font-mono text-[0.72rem] text-accent-blue tracking-[0.1em] mb-1"
+            >
+              IEEE Computer Society IIUC SB Chapter
+            </div>
+            <div class="font-mono text-[0.7rem] text-text-light mb-3">
+              Sep 2025 – Present · 1 yrs
+            </div>
+            <ul class="list-none p-0">
+              <li
+                class="text-[0.82rem] text-text-mid leading-[1.5] pl-5 relative mb-1 before:content-['▸'] before:absolute before:left-0 before:text-accent-orange before:text-[0.75rem]"
+              >
+                Technical leadership and student representation
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="reveal flex gap-5 items-start">
+          <div
+            class="flex-shrink-0 w-14 h-14 rounded-xl overflow-hidden bg-[#f8f9fa] flex items-center justify-center shadow-[0_2px_8px_rgba(0,0,0,0.08)] transition-all duration-200 hover:scale-[1.02] hover:shadow-[0_4px_12px_rgba(0,119,204,0.15)]"
+          >
+            <img
+              src="images/ieee wie.jpg"
+              alt="IEEE WIE Logo"
+              class="w-full h-full object-contain p-2"
+            />
+          </div>
+          <div class="flex-1">
+            <div
+              class="font-heading text-[0.85rem] font-bold text-text-dark mb-0.5"
+            >
+              Executive Committee Member
+            </div>
+            <div
+              class="font-mono text-[0.72rem] text-accent-blue tracking-[0.1em] mb-1"
+            >
+              IEEE IIUC SB WIE Affinity Group
+            </div>
+            <div class="font-mono text-[0.7rem] text-text-light mb-3">
+              Sep 2025 – Present · 1 yrs
+            </div>
+            <ul class="list-none p-0">
+              <li
+                class="text-[0.82rem] text-text-mid leading-[1.5] pl-5 relative mb-1 before:content-['▸'] before:absolute before:left-0 before:text-accent-orange before:text-[0.75rem]"
+              >
+                Women in Engineering initiatives and outreach
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="reveal flex gap-5 items-start">
+          <div
+            class="flex-shrink-0 w-14 h-14 rounded-xl overflow-hidden bg-[#f8f9fa] flex items-center justify-center shadow-[0_2px_8px_rgba(0,0,0,0.08)] transition-all duration-200 hover:scale-[1.02] hover:shadow-[0_4px_12px_rgba(0,119,204,0.15)]"
+          >
+            <img
+              src="images/ieee comsoc.jpg"
+              alt="IEEE Communications Society Logo"
+              class="w-full h-full object-contain p-2"
+            />
+          </div>
+          <div class="flex-1">
+            <div
+              class="font-heading text-[0.85rem] font-bold text-text-dark mb-0.5"
+            >
+              Executive Committee Member
+            </div>
+            <div
+              class="font-mono text-[0.72rem] text-accent-blue tracking-[0.1em] mb-1"
+            >
+              IEEE Communications Society
+            </div>
+            <div class="font-mono text-[0.7rem] text-text-light mb-3">
+              Sep 2025 – Present · 1 yrs
+            </div>
+            <ul class="list-none p-0">
+              <li
+                class="text-[0.82rem] text-text-mid leading-[1.5] pl-5 relative mb-1 before:content-['▸'] before:absolute before:left-0 before:text-accent-orange before:text-[0.75rem]"
+              >
+                Communications and networking events
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="reveal flex gap-5 items-start">
+          <div
+            class="flex-shrink-0 w-14 h-14 rounded-xl overflow-hidden bg-[#f8f9fa] flex items-center justify-center shadow-[0_2px_8px_rgba(0,0,0,0.08)] transition-all duration-200 hover:scale-[1.02] hover:shadow-[0_4px_12px_rgba(0,119,204,0.15)]"
+          >
+            <img
+              src="images/iiuc ieee student branch.jpg"
+              alt="IEEE Student Branch Logo"
+              class="w-full h-full object-contain p-2"
+            />
+          </div>
+          <div class="flex-1">
+            <div
+              class="font-heading text-[0.85rem] font-bold text-text-dark mb-0.5"
+            >
+              Volunteer &amp; Community Organizer
+            </div>
+            <div
+              class="font-mono text-[0.72rem] text-accent-blue tracking-[0.1em] mb-1"
+            >
+              IEEE IIUC Student Branch
+            </div>
+            <div class="font-mono text-[0.7rem] text-text-light mb-3">
+              2024 – Present · 2 yrs 5 mos
+            </div>
+            <ul class="list-none p-0">
+              <li
+                class="text-[0.82rem] text-text-mid leading-[1.5] pl-5 relative mb-1 before:content-['▸'] before:absolute before:left-0 before:text-accent-orange before:text-[0.75rem]"
+              >
+                Coordinated 100+ participants in technical seminars
+              </li>
+              <li
+                class="text-[0.82rem] text-text-mid leading-[1.5] pl-5 relative mb-1 before:content-['▸'] before:absolute before:left-0 before:text-accent-orange before:text-[0.75rem]"
+              >
+                Managed volunteer teams and event logistics
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOBBIES -->
+    <section
+      id="hobbies"
+      class="relative z-[2] px-[8vw] py-24 bg-[rgba(0,119,204,0.025)]"
+    >
+      <div
+        class="font-mono text-[0.7rem] tracking-[0.4em] text-accent-blue uppercase mb-2"
+      ></div>
+      <div
+        class="font-heading text-[clamp(1.8rem,3.5vw,2.8rem)] font-bold text-text-dark mb-2 reveal"
+      >
+        Hobbies &amp; Extracurricular
+      </div>
+      <div
+        class="font-mono text-[0.85rem] tracking-[0.1em] text-text-light mb-4 reveal"
+      >
+        Life outside the screen keeps me sharp, curious, and creatively charged.
+      </div>
+      <div class="section-line"></div>
+      <p
+        class="max-w-[650px] text-[0.92rem] text-text-mid leading-[1.8] mb-12 reveal"
+      >
+        Here's what I love doing when I'm not building things.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+        <div class="grid grid-cols-2 gap-5 content-start">
+          <div
+            class="hobby-card reveal glass border border-[rgba(0,119,204,0.13)] px-5 py-6 clip-corner-cut-sm cursor-none shadow-[0_2px_12px_rgba(0,119,204,0.05)] transition-all duration-300"
+          >
+            <div
+              class="hobby-icon text-[1.5rem] text-accent-blue mb-3 transition-all duration-300"
+            >
+              <i class="fas fa-camera"></i>
+            </div>
+            <h4
+              class="font-heading text-[0.78rem] font-bold text-text-dark mb-1"
+            >
+              Photography
+            </h4>
+            <p class="text-[0.78rem] text-text-mid leading-[1.55]">
+              Street &amp; portrait photography; capturing moments with a
+              minimalist eye.
+            </p>
+          </div>
+          <div
+            class="hobby-card reveal glass border border-[rgba(0,119,204,0.13)] px-5 py-6 clip-corner-cut-sm cursor-none shadow-[0_2px_12px_rgba(0,119,204,0.05)] transition-all duration-300"
+          >
+            <div
+              class="hobby-icon text-[1.5rem] text-accent-blue mb-3 transition-all duration-300"
+            >
+              <i class="fas fa-utensils"></i>
+            </div>
+            <h4
+              class="font-heading text-[0.78rem] font-bold text-text-dark mb-1"
+            >
+              Food Exploring
+            </h4>
+            <p class="text-[0.78rem] text-text-mid leading-[1.55]">
+              Hunting down hidden gems, trying new cuisines, and reviewing local
+              spots.
+            </p>
+          </div>
+          <div
+            class="hobby-card reveal glass border border-[rgba(0,119,204,0.13)] px-5 py-6 clip-corner-cut-sm cursor-none shadow-[0_2px_12px_rgba(0,119,204,0.05)] transition-all duration-300"
+          >
+            <div
+              class="hobby-icon text-[1.5rem] text-accent-blue mb-3 transition-all duration-300"
+            >
+              <i class="fas fa-music"></i>
+            </div>
+            <h4
+              class="font-heading text-[0.78rem] font-bold text-text-dark mb-1"
+            >
+              Music
+            </h4>
+            <p class="text-[0.78rem] text-text-mid leading-[1.55]">
+              Amateur guitarist, ambient music enthusiast, and playlist curator.
+            </p>
+          </div>
+          <div
+            class="hobby-card reveal glass border border-[rgba(0,119,204,0.13)] px-5 py-6 clip-corner-cut-sm cursor-none shadow-[0_2px_12px_rgba(0,119,204,0.05)] transition-all duration-300"
+          >
+            <div
+              class="hobby-icon text-[1.5rem] text-accent-blue mb-3 transition-all duration-300"
+            >
+              <i class="fas fa-swimmer"></i>
+            </div>
+            <h4
+              class="font-heading text-[0.78rem] font-bold text-text-dark mb-1"
+            >
+              Swimming
+            </h4>
+            <p class="text-[0.78rem] text-text-mid leading-[1.55]">
+              Water therapy — clears my head and keeps me active.
+            </p>
+          </div>
+          <div
+            class="hobby-card reveal glass border border-[rgba(0,119,204,0.13)] px-5 py-6 clip-corner-cut-sm cursor-none shadow-[0_2px_12px_rgba(0,119,204,0.05)] transition-all duration-300"
+          >
+            <div
+              class="hobby-icon text-[1.5rem] text-accent-blue mb-3 transition-all duration-300"
+            >
+              <i class="fas fa-palette"></i>
+            </div>
+            <h4
+              class="font-heading text-[0.78rem] font-bold text-text-dark mb-1"
+            >
+              Digital Art
+            </h4>
+            <p class="text-[0.78rem] text-text-mid leading-[1.55]">
+              Generative art experiments, illustrations, and Procreate
+              sketching.
+            </p>
+          </div>
+          <div
+            class="hobby-card reveal glass border border-[rgba(0,119,204,0.13)] px-5 py-6 clip-corner-cut-sm cursor-none shadow-[0_2px_12px_rgba(0,119,204,0.05)] transition-all duration-300"
+          >
+            <div
+              class="hobby-icon text-[1.5rem] text-accent-blue mb-3 transition-all duration-300"
+            >
+              <i class="fas fa-gamepad"></i>
+            </div>
+            <h4
+              class="font-heading text-[0.78rem] font-bold text-text-dark mb-1"
+            >
+              Game Design
+            </h4>
+            <p class="text-[0.78rem] text-text-mid leading-[1.55]">
+              Exploring game mechanics, level design, and interactive
+              storytelling.
+            </p>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <div>
+            <div class="extra-item flex gap-4 mb-6">
+              <div
+                class="w-11 h-11 flex-shrink-0 bg-gradient-to-br from-[#e4eefb] to-[#d0e4f7] border border-[rgba(0,119,204,0.18)] rounded-lg flex items-center justify-center text-[1.1rem] text-accent-blue"
+              >
+                <i class="fas fa-chalkboard-teacher"></i>
+              </div>
+              <div>
+                <span
+                  class="font-mono text-[0.62rem] tracking-[0.1em] text-accent-orange border border-[rgba(232,93,4,0.22)] px-1.5 py-0.5 uppercase inline-block mb-1"
+                  >Volunteering</span
+                >
+                <h4
+                  class="font-heading text-[0.78rem] font-bold text-text-dark mb-1"
+                >
+                  Tech Mentor — Code for Good
+                </h4>
+                <p class="text-[0.8rem] text-text-mid leading-[1.55]">
+                  Volunteering as a frontend mentor for youth learning to code,
+                  bi-weekly sessions.
+                </p>
+              </div>
+            </div>
+            <div class="extra-item flex gap-4 mb-6">
+              <div
+                class="w-11 h-11 flex-shrink-0 bg-gradient-to-br from-[#e4eefb] to-[#d0e4f7] border border-[rgba(0,119,204,0.18)] rounded-lg flex items-center justify-center text-[1.1rem] text-accent-blue"
+              >
+                <i class="fas fa-microphone-alt"></i>
+              </div>
+              <div>
+                <span
+                  class="font-mono text-[0.62rem] tracking-[0.1em] text-accent-orange border border-[rgba(232,93,4,0.22)] px-1.5 py-0.5 uppercase inline-block mb-1"
+                  >Speaker</span
+                >
+                <h4
+                  class="font-heading text-[0.78rem] font-bold text-text-dark mb-1"
+                >
+                  Speaker — Tech Conference
+                </h4>
+                <p class="text-[0.8rem] text-text-mid leading-[1.55]">
+                  Delivered talk on "Accessible Animations" at community
+                  conference.
+                </p>
+              </div>
+            </div>
+            <div class="extra-item flex gap-4 mb-6">
+              <div
+                class="w-11 h-11 flex-shrink-0 bg-gradient-to-br from-[#e4eefb] to-[#d0e4f7] border border-[rgba(0,119,204,0.18)] rounded-lg flex items-center justify-center text-[1.1rem] text-accent-blue"
+              >
+                <i class="fas fa-truck"></i>
+              </div>
+              <div>
+                <span
+                  class="font-mono text-[0.62rem] tracking-[0.1em] text-accent-orange border border-[rgba(232,93,4,0.22)] px-1.5 py-0.5 uppercase inline-block mb-1"
+                  >Logistics</span
+                >
+                <h4
+                  class="font-heading text-[0.78rem] font-bold text-text-dark mb-1"
+                >
+                  Logistics Coordinator — IEEE Events
+                </h4>
+                <p class="text-[0.8rem] text-text-mid leading-[1.55]">
+                  Managed equipment, venue setup, on-ground coordination for
+                  200+ attendees.
+                </p>
+              </div>
+            </div>
+            <div class="extra-item flex gap-4 mb-6">
+              <div
+                class="w-11 h-11 flex-shrink-0 bg-gradient-to-br from-[#e4eefb] to-[#d0e4f7] border border-[rgba(0,119,204,0.18)] rounded-lg flex items-center justify-center text-[1.1rem] text-accent-blue"
+              >
+                <i class="fas fa-calendar-alt"></i>
+              </div>
+              <div>
+                <span
+                  class="font-mono text-[0.62rem] tracking-[0.1em] text-accent-orange border border-[rgba(232,93,4,0.22)] px-1.5 py-0.5 uppercase inline-block mb-1"
+                  >Event Management</span
+                >
+                <h4
+                  class="font-heading text-[0.78rem] font-bold text-text-dark mb-1"
+                >
+                  Event Organizer — IIUC Computer Club
+                </h4>
+                <p class="text-[0.8rem] text-text-mid leading-[1.55]">
+                  Planned and executed workshops, hackathons, and networking
+                  sessions.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKS (all 11 projects) -->
+    <section
+      id="works"
+      class="relative z-[2] px-[8vw] py-24 bg-[rgba(232,93,4,0.02)]"
+    >
+      <div
+        class="font-mono text-[0.7rem] tracking-[0.4em] text-accent-blue uppercase mb-2"
+      ></div>
+      <div
+        class="font-heading text-[clamp(1.8rem,3.5vw,2.8rem)] font-bold text-text-dark mb-2 reveal"
+      >
+        Selected Works
+      </div>
+      <div
+        class="font-mono text-[0.85rem] tracking-[0.1em] text-text-light mb-4 reveal"
+      >
+        11+ projects across web, mobile, ML, and systems programming.
+      </div>
+      <div class="section-line"></div>
+
+      <div class="works-flow">
+        <!-- work 1 - Property Management System -->
+        <div class="flow-block flex items-center justify-between mb-16 reveal">
+          <div
+            class="work-img flow-half w-[42%] rounded-2xl overflow-hidden transition-transform duration-300 aspect-[16/10] bg-gradient-to-br from-[#dce9f8] to-[#c8ddf5]"
+          >
+            <img
+              src="images/w1.jpg"
+              alt="Property Management System"
+              class="w-full h-full object-cover block"
+            />
+          </div>
+          <div
+            class="flow-half w-[42%] glass p-6 rounded-xl border border-[rgba(0,119,204,0.2)] transition-all duration-300 relative hover:-translate-y-1 hover:shadow-[0_10px_25px_rgba(0,119,204,0.15)]"
+          >
+            <span
+              class="absolute -top-2.5 right-4 text-[0.65rem] bg-accent-orange text-white px-2 py-0.5 rounded font-mono"
+              >C Programming</span
+            >
+            <h3 class="font-heading text-[1.1rem] font-bold mb-1">
+              Property Management System
+            </h3>
+            <p class="text-[0.75rem] text-accent-blue mb-4 font-mono">
+              C • File Handling • Data Structures
+            </p>
+            <ul class="pl-4 list-disc">
+              <li class="text-[0.85rem] mb-2 text-text-mid leading-[1.5]">
+                Property management with tenant records and payment tracking
+              </li>
+              <li class="text-[0.85rem] mb-2 text-text-mid leading-[1.5]">
+                File handling for data persistence
+              </li>
+            </ul>
+            <div class="flex gap-4 mt-4">
+              <a
+                href="https://github.com/aisraw/PropertyManagementSystem"
+                class="work-link font-mono text-[0.7rem] tracking-[0.05em] text-accent-blue no-underline inline-flex items-center gap-1 transition-all duration-200"
+                ><i class="fab fa-github"></i> Source Code</a
+              >
+              <a
+                href="https://aisraw.github.io/PropertyManagementSystem/"
+                class="work-link font-mono text-[0.7rem] tracking-[0.05em] text-accent-blue no-underline inline-flex items-center gap-1 transition-all duration-200"
+                ><i class="fas fa-external-link-alt"></i> Live Demo</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- work 2 - Travel Planner -->
+        <div
+          class="flow-block flex flex-row-reverse items-center justify-between mb-16 reveal"
+        >
+          <div
+            class="work-img flow-half w-[42%] rounded-2xl overflow-hidden transition-transform duration-300 aspect-[16/10] bg-gradient-to-br from-[#dce9f8] to-[#c8ddf5]"
+          >
+            <img
+              src="images/w2.jpg"
+              alt="Travel Planner"
+              class="w-full h-full object-cover block"
+            />
+          </div>
+          <div
+            class="flow-half w-[42%] glass p-6 rounded-xl border border-[rgba(0,119,204,0.2)] transition-all duration-300 relative hover:-translate-y-1 hover:shadow-[0_10px_25px_rgba(0,119,204,0.15)]"
+          >
+            <span
+              class="absolute -top-2.5 right-4 text-[0.65rem] bg-accent-orange text-white px-2 py-0.5 rounded font-mono"
+              >C++</span
+            >
+            <h3 class="font-heading text-[1.1rem] font-bold mb-1">
+              Travel Planner
+            </h3>
+            <p class="text-[0.75rem] text-accent-blue mb-4 font-mono">
+              C++ • OOP • STL • Algorithms
+            </p>
+            <ul class="pl-4 list-disc">
+              <li class="text-[0.85rem] mb-2 text-text-mid leading-[1.5]">
+                Route optimization and budget calculator for travel planning
+              </li>
+              <li class="text-[0.85rem] mb-2 text-text-mid leading-[1.5]">
+                Itinerary generator using OOP principles
+              </li>
+            </ul>
+            <div class="flex gap-4 mt-4">
+              <a
+                href="https://github.com/aisraw/Travel-Management-System"
+                class="work-link font-mono text-[0.7rem] tracking-[0.05em] text-accent-blue no-underline inline-flex items-center gap-1 transition-all duration-200"
+                ><i class="fab fa-github"></i> Source Code</a
+              >
+              <a
+                href="https://aisraw.github.io/Travel-Management-System/"
+                class="work-link font-mono text-[0.7rem] tracking-[0.05em] text-accent-blue no-underline inline-flex items-center gap-1 transition-all duration-200"
+                ><i class="fas fa-external-link-alt"></i> Live Demo</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- work 3 - E-Commerce Website -->
+        <div class="flow-block flex items-center justify-between mb-16 reveal">
+          <div
+            class="work-img flow-half w-[42%] rounded-2xl overflow-hidden transition-transform duration-300 aspect-[16/10] bg-gradient-to-br from-[#dce9f8] to-[#c8ddf5]"
+          >
+            <img
+              src="images/w3.jpg"
+              alt="E-Commerce Website"
+              class="w-full h-full object-cover block"
+            />
+          </div>
+          <div
+            class="flow-half w-[42%] glass p-6 rounded-xl border border-[rgba(0,119,204,0.2)] transition-all duration-300 relative hover:-translate-y-1 hover:shadow-[0_10px_25px_rgba(0,119,204,0.15)]"
+          >
+            <span
+              class="absolute -top-2.5 right-4 text-[0.65rem] bg-accent-orange text-white px-2 py-0.5 rounded font-mono"
+              >Web Dev</span
+            >
+            <h3 class="font-heading text-[1.1rem] font-bold mb-1">
+              E-Commerce Website
+            </h3>
+            <p class="text-[0.75rem] text-accent-blue mb-4 font-mono">
+              HTML5 • CSS3 • JavaScript • LocalStorage
+            </p>
+            <ul class="pl-4 list-disc">
+              <li class="text-[0.85rem] mb-2 text-text-mid leading-[1.5]">
+                Responsive product catalog with shopping cart functionality
+              </li>
+              <li class="text-[0.85rem] mb-2 text-text-mid leading-[1.5]">
+                LocalStorage for persistent cart data
+              </li>
+            </ul>
+            <div class="flex gap-4 mt-4">
+              <a
+                href="https://github.com/aisraw/E-commerce-Homepage"
+                class="work-link font-mono text-[0.7rem] tracking-[0.05em] text-accent-blue no-underline inline-flex items-center gap-1 transition-all duration-200"
+                ><i class="fab fa-github"></i> Source Code</a
+              >
+              <a
+                href="https://aisraw.github.io/E-commerce-Homepage/"
+                class="work-link font-mono text-[0.7rem] tracking-[0.05em] text-accent-blue no-underline inline-flex items-center gap-1 transition-all duration-200"
+                ><i class="fas fa-external-link-alt"></i> Live Demo</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- work 4 - Smart Threat Detection -->
+        <div
+          class="flow-block flex flex-row-reverse items-center justify-between mb-16 reveal"
+        >
+          <div
+            class="work-img flow-half w-[42%] rounded-2xl overflow-hidden transition-transform duration-300 aspect-[16/10] bg-gradient-to-br from-[#dce9f8] to-[#c8ddf5]"
+          >
+            <img
+              src="images/w4.jpg"
+              alt="Smart Threat Detection"
+              class="w-full h-full object-cover block"
+            />
+          </div>
+          <div
+            class="flow-half w-[42%] glass p-6 rounded-xl border border-[rgba(0,119,204,0.2)] transition-all duration-300 relative hover:-translate-y-1 hover:shadow-[0_10px_25px_rgba(0,119,204,0.15)]"
+          >
+            <span
+              class="absolute -top-2.5 right-4 text-[0.65rem] bg-accent-orange text-white px-2 py-0.5 rounded font-mono"
+              >Advanced JS</span
+            >
+            <h3 class="font-heading text-[1.1rem] font-bold mb-1">
+              Smart Threat Detection
+            </h3>
+            <p class="text-[0.75rem] text-accent-blue mb-4 font-mono">
+              JavaScript • REST API • Chart.js
+            </p>
+            <ul class="pl-4 list-disc">
+              <li class="text-[0.85rem] mb-2 text-text-mid leading-[1.5]">
+                Real-time threat analysis with anomaly detection
+              </li>
+              <li class="text-[0.85rem] mb-2 text-text-mid leading-[1.5]">
+                Interactive dashboards with data visualization
+              </li>
+            </ul>
+            <div class="flex gap-4 mt-4">
+              <a
+                href="https://github.com/aisraw/Smart-Threat-Detection"
+                class="work-link font-mono text-[0.7rem] tracking-[0.05em] text-accent-blue no-underline inline-flex items-center gap-1 transition-all duration-200"
+                ><i class="fab fa-github"></i> Source Code</a
+              >
+              <a
+                href="https://aisraw.github.io/Smart-Threat-Detection/"
+                class="work-link font-mono text-[0.7rem] tracking-[0.05em] text-accent-blue no-underline inline-flex items-center gap-1 transition-all duration-200"
+                ><i class="fas fa-external-link-alt"></i> Live Demo</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- work 5 - Blood Donation System -->
+        <div class="flow-block flex items-center justify-between mb-16 reveal">
+          <div
+            class="work-img flow-half w-[42%] rounded-2xl overflow-hidden transition-transform duration-300 aspect-[16/10] bg-gradient-to-br from-[#dce9f8] to-[#c8ddf5]"
+          >
+            <img
+              src="images/w5.jpg"
+              alt="Blood Donation System"
+              class="w-full h-full object-cover block"
+            />
+          </div>
+          <div
+            class="flow-half w-[42%] glass p-6 rounded-xl border border-[rgba(0,119,204,0.2)] transition-all duration-300 relative hover:-translate-y-1 hover:shadow-[0_10px_25px_rgba(0,119,204,0.15)]"
+          >
+            <span
+              class="absolute -top-2.5 right-4 text-[0.65rem] bg-accent-orange text-white px-2 py-0.5 rounded font-mono"
+              >Django</span
+            >
+            <h3 class="font-heading text-[1.1rem] font-bold mb-1">
+              Blood Donation System
+            </h3>
+            <p class="text-[0.75rem] text-accent-blue mb-4 font-mono">
+              Django • Python • SQLite
+            </p>
+            <ul class="pl-4 list-disc">
+              <li class="text-[0.85rem] mb-2 text-text-mid leading-[1.5]">
+                Full-stack app connecting donors with recipients
+              </li>
+              <li class="text-[0.85rem] mb-2 text-text-mid leading-[1.5]">
+                Real-time availability tracking
+              </li>
+            </ul>
+            <div class="flex gap-4 mt-4">
+              <a
+                href="https://github.com/aisraw/Blood-Donation-Management-System"
+                class="work-link font-mono text-[0.7rem] tracking-[0.05em] text-accent-blue no-underline inline-flex items-center gap-1 transition-all duration-200"
+                ><i class="fab fa-github"></i> Source Code</a
+              >
+              <a
+                href="https://aisraw.github.io/Blood-Donation-Management-System/"
+                class="work-link font-mono text-[0.7rem] tracking-[0.05em] text-accent-blue no-underline inline-flex items-center gap-1 transition-all duration-200"
+                ><i class="fas fa-external-link-alt"></i> Live Demo</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- work 6 - EcoSphere DBMS -->
+        <div
+          class="flow-block flex flex-row-reverse items-center justify-between mb-16 reveal"
+        >
+          <div
+            class="work-img flow-half w-[42%] rounded-2xl overflow-hidden transition-transform duration-300 aspect-[16/10] bg-gradient-to-br from-[#dce9f8] to-[#c8ddf5]"
+          >
+            <img
+              src="images/w6.jpg"
+              alt="EcoSphere DBMS"
+              class="w-full h-full object-cover block"
+            />
+          </div>
+          <div
+            class="flow-half w-[42%] glass p-6 rounded-xl border border-[rgba(0,119,204,0.2)] transition-all duration-300 relative hover:-translate-y-1 hover:shadow-[0_10px_25px_rgba(0,119,204,0.15)]"
+          >
+            <span
+              class="absolute -top-2.5 right-4 text-[0.65rem] bg-accent-orange text-white px-2 py-0.5 rounded font-mono"
+              >Oracle DB</span
+            >
+            <h3 class="font-heading text-[1.1rem] font-bold mb-1">
+              EcoSphere — Oracle DBMS
+            </h3>
+            <p class="text-[0.75rem] text-accent-blue mb-4 font-mono">
+              Oracle SQL • PL/SQL • Data Visualization
+            </p>
+            <ul class="pl-4 list-disc">
+              <li class="text-[0.85rem] mb-2 text-text-mid leading-[1.5]">
+                Environmental data management with complex queries
+              </li>
+              <li class="text-[0.85rem] mb-2 text-text-mid leading-[1.5]">
+                Stored procedures for data validation
+              </li>
+            </ul>
+            <div class="flex gap-4 mt-4">
+              <a
+                href="https://github.com/aisraw/EcoSphere"
+                class="work-link font-mono text-[0.7rem] tracking-[0.05em] text-accent-blue no-underline inline-flex items-center gap-1 transition-all duration-200"
+                ><i class="fab fa-github"></i> Source Code</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- work 7 - DSA Challenge Game -->
+        <div class="flow-block flex items-center justify-between mb-16 reveal">
+          <div
+            class="work-img flow-half w-[42%] rounded-2xl overflow-hidden transition-transform duration-300 aspect-[16/10] bg-gradient-to-br from-[#dce9f8] to-[#c8ddf5]"
+          >
+            <img
+              src="images/w7.jpg"
+              alt="DSA Game"
+              class="w-full h-full object-cover block"
+            />
+          </div>
+          <div
+            class="flow-half w-[42%] glass p-6 rounded-xl border border-[rgba(0,119,204,0.2)] transition-all duration-300 relative hover:-translate-y-1 hover:shadow-[0_10px_25px_rgba(0,119,204,0.15)]"
+          >
+            <span
+              class="absolute -top-2.5 right-4 text-[0.65rem] bg-accent-orange text-white px-2 py-0.5 rounded font-mono"
+              >Game Dev</span
+            >
+            <h3 class="font-heading text-[1.1rem] font-bold mb-1">
+              DSA Challenge Game
+            </h3>
+            <p class="text-[0.75rem] text-accent-blue mb-4 font-mono">
+              HTML/CSS/JS • Canvas API • DSA
+            </p>
+            <ul class="pl-4 list-disc">
+              <li class="text-[0.85rem] mb-2 text-text-mid leading-[1.5]">
+                Interactive game teaching Data Structures &amp; Algorithms
+              </li>
+              <li class="text-[0.85rem] mb-2 text-text-mid leading-[1.5]">
+                Sorting visualizations and pathfinding challenges
+              </li>
+            </ul>
+            <div class="flex gap-4 mt-4">
+              <a
+                href="https://github.com/aisraw/PIXELDNA-Algorithmic-Rescue-Mission"
+                class="work-link font-mono text-[0.7rem] tracking-[0.05em] text-accent-blue no-underline inline-flex items-center gap-1 transition-all duration-200"
+                ><i class="fab fa-github"></i> Source Code</a
+              >
+              <a
+                href="https://aisraw.github.io/PIXELDNA-Algorithmic-Rescue-Mission/"
+                class="work-link font-mono text-[0.7rem] tracking-[0.05em] text-accent-blue no-underline inline-flex items-center gap-1 transition-all duration-200"
+                ><i class="fas fa-external-link-alt"></i> Play Game</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- work 8 - Academic Routine Manager -->
+        <div
+          class="flow-block flex flex-row-reverse items-center justify-between mb-16 reveal"
+        >
+          <div
+            class="work-img flow-half w-[42%] rounded-2xl overflow-hidden transition-transform duration-300 aspect-[16/10] bg-gradient-to-br from-[#dce9f8] to-[#c8ddf5]"
+          >
+            <img
+              src="images/w8.jpg"
+              alt="Academic Routine"
+              class="w-full h-full object-cover block"
+            />
+          </div>
+          <div
+            class="flow-half w-[42%] glass p-6 rounded-xl border border-[rgba(0,119,204,0.2)] transition-all duration-300 relative hover:-translate-y-1 hover:shadow-[0_10px_25px_rgba(0,119,204,0.15)]"
+          >
+            <span
+              class="absolute -top-2.5 right-4 text-[0.65rem] bg-accent-orange text-white px-2 py-0.5 rounded font-mono"
+              >DaisyUI</span
+            >
+            <h3 class="font-heading text-[1.1rem] font-bold mb-1">
+              Academic Routine Manager
+            </h3>
+            <p class="text-[0.75rem] text-accent-blue mb-4 font-mono">
+              HTML/CSS/JS • DaisyUI • Tailwind
+            </p>
+            <ul class="pl-4 list-disc">
+              <li class="text-[0.85rem] mb-2 text-text-mid leading-[1.5]">
+                Drag-drop class schedule management
+              </li>
+              <li class="text-[0.85rem] mb-2 text-text-mid leading-[1.5]">
+                LocalStorage for saving routines
+              </li>
+            </ul>
+            <div class="flex gap-4 mt-4">
+              <a
+                href="https://github.com/aisraw/Academic-Routine"
+                class="work-link font-mono text-[0.7rem] tracking-[0.05em] text-accent-blue no-underline inline-flex items-center gap-1 transition-all duration-200"
+                ><i class="fab fa-github"></i> Source Code</a
+              >
+              <a
+                href="https://aisraw.github.io/Academic-Routine/"
+                class="work-link font-mono text-[0.7rem] tracking-[0.05em] text-accent-blue no-underline inline-flex items-center gap-1 transition-all duration-200"
+                ><i class="fas fa-external-link-alt"></i> Live Demo</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- work 9 - Matrimonial Matchmaking Platform -->
+        <div class="flow-block flex items-center justify-between mb-16 reveal">
+          <div
+            class="work-img flow-half w-[42%] rounded-2xl overflow-hidden transition-transform duration-300 aspect-[16/10] bg-gradient-to-br from-[#dce9f8] to-[#c8ddf5]"
+          >
+            <img
+              src="images/w9.jpg"
+              alt="Matrimonial Matchmaking Platform"
+              class="w-full h-full object-cover block"
+            />
+          </div>
+          <div
+            class="flow-half w-[42%] glass p-6 rounded-xl border border-[rgba(0,119,204,0.2)] transition-all duration-300 relative hover:-translate-y-1 hover:shadow-[0_10px_25px_rgba(0,119,204,0.15)]"
+          >
+            <span
+              class="absolute -top-2.5 right-4 text-[0.65rem] bg-accent-orange text-white px-2 py-0.5 rounded font-mono"
+              >Tailwind CSS</span
+            >
+            <h3 class="font-heading text-[1.1rem] font-bold mb-1">
+              Matrimonial Matchmaking Platform
+            </h3>
+            <p class="text-[0.75rem] text-accent-blue mb-4 font-mono">
+              Tailwind CSS • DaisyUI • JavaScript • HTML5
+            </p>
+            <ul class="pl-4 list-disc">
+              <li class="text-[0.85rem] mb-2 text-text-mid leading-[1.5]">
+                Profile creation with advanced search filters and interest
+                management
+              </li>
+              <li class="text-[0.85rem] mb-2 text-text-mid leading-[1.5]">
+                Secure messaging system between matched profiles
+              </li>
+              <li class="text-[0.85rem] mb-2 text-text-mid leading-[1.5]">
+                Modern responsive design with Tailwind CSS and DaisyUI
+              </li>
+            </ul>
+            <div class="flex gap-4 mt-4">
+              <a
+                href="https://github.com/aisraw/Matrimonial-Website"
+                class="work-link font-mono text-[0.7rem] tracking-[0.05em] text-accent-blue no-underline inline-flex items-center gap-1 transition-all duration-200"
+                ><i class="fab fa-github"></i> Source Code</a
+              >
+              <a
+                href="https://aisraw.github.io/Matrimonial-Website/"
+                class="work-link font-mono text-[0.7rem] tracking-[0.05em] text-accent-blue no-underline inline-flex items-center gap-1 transition-all duration-200"
+                ><i class="fas fa-external-link-alt"></i> Live Demo</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- work 10 - Online Shopping Cart -->
+        <div
+          class="flow-block flex flex-row-reverse items-center justify-between mb-16 reveal"
+        >
+          <div
+            class="work-img flow-half w-[42%] rounded-2xl overflow-hidden transition-transform duration-300 aspect-[16/10] bg-gradient-to-br from-[#dce9f8] to-[#c8ddf5]"
+          >
+            <img
+              src="images/w10.jpg"
+              alt="Online Shopping Cart Console"
+              class="w-full h-full object-cover block"
+            />
+          </div>
+          <div
+            class="flow-half w-[42%] glass p-6 rounded-xl border border-[rgba(0,119,204,0.2)] transition-all duration-300 relative hover:-translate-y-1 hover:shadow-[0_10px_25px_rgba(0,119,204,0.15)]"
+          >
+            <span
+              class="absolute -top-2.5 right-4 text-[0.65rem] bg-accent-orange text-white px-2 py-0.5 rounded font-mono"
+              >Console App</span
+            >
+            <h3 class="font-heading text-[1.1rem] font-bold mb-1">
+              Online Shopping Cart (Console Based)
+            </h3>
+            <p class="text-[0.75rem] text-accent-blue mb-4 font-mono">
+              Python/Java/C++ • File I/O • Data Structures
+            </p>
+            <ul class="pl-4 list-disc">
+              <li class="text-[0.85rem] mb-2 text-text-mid leading-[1.5]">
+                Terminal-based e-commerce simulation with cart operations
+              </li>
+              <li class="text-[0.85rem] mb-2 text-text-mid leading-[1.5]">
+                Product management, billing system, and order history tracking
+              </li>
+              <li class="text-[0.85rem] mb-2 text-text-mid leading-[1.5]">
+                File I/O for data persistence between sessions
+              </li>
+            </ul>
+            <div class="flex gap-4 mt-4">
+              <a
+                href="https://github.com/aisraw/Online-Shopping-Cart-"
+                class="work-link font-mono text-[0.7rem] tracking-[0.05em] text-accent-blue no-underline inline-flex items-center gap-1 transition-all duration-200"
+                ><i class="fab fa-github"></i> Source Code</a
+              >
+              <a
+                href="https://aisraw.github.io/Online-Shopping-Cart-/"
+                class="work-link font-mono text-[0.7rem] tracking-[0.05em] text-accent-blue no-underline inline-flex items-center gap-1 transition-all duration-200"
+                ><i class="fas fa-terminal"></i> Run in Terminal</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- work 11 - Personal Portfolio Website -->
+        <div class="flow-block flex items-center justify-between mb-16 reveal">
+          <div
+            class="work-img flow-half w-[42%] rounded-2xl overflow-hidden transition-transform duration-300 aspect-[16/10] bg-gradient-to-br from-[#dce9f8] to-[#c8ddf5]"
+          >
+            <img
+              src="images/w11.jpg"
+              alt="Personal Portfolio Website"
+              class="w-full h-full object-cover block"
+            />
+          </div>
+          <div
+            class="flow-half w-[42%] glass p-6 rounded-xl border border-[rgba(0,119,204,0.2)] transition-all duration-300 relative hover:-translate-y-1 hover:shadow-[0_10px_25px_rgba(0,119,204,0.15)]"
+          >
+            <span
+              class="absolute -top-2.5 right-4 text-[0.65rem] bg-accent-orange text-white px-2 py-0.5 rounded font-mono"
+              >Tailwind + DaisyUI</span
+            >
+            <h3 class="font-heading text-[1.1rem] font-bold mb-1">
+              Personal Portfolio Website
+            </h3>
+            <p class="text-[0.75rem] text-accent-blue mb-4 font-mono">
+              Figma • Tailwind CSS • DaisyUI • JavaScript
+            </p>
+            <ul class="pl-4 list-disc">
+              <li class="text-[0.85rem] mb-2 text-text-mid leading-[1.5]">
+                Designed in Figma, built with Tailwind CSS & DaisyUI components
+              </li>
+              <li class="text-[0.85rem] mb-2 text-text-mid leading-[1.5]">
+                Responsive portfolio showcasing projects, skills & achievements
+              </li>
+            </ul>
+            <div class="flex gap-4 mt-4">
+              <a
+                href="https://github.com/aisraw/portfolio"
+                class="work-link font-mono text-[0.7rem] tracking-[0.05em] text-accent-blue no-underline inline-flex items-center gap-1 transition-all duration-200"
+                ><i class="fab fa-github"></i> Source Code</a
+              >
+              <a
+                href="https://aisraw.github.io/portfolio/"
+                class="work-link font-mono text-[0.7rem] tracking-[0.05em] text-accent-blue no-underline inline-flex items-center gap-1 transition-all duration-200"
+                ><i class="fas fa-external-link-alt"></i> Live Demo</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="relative z-[2] px-[8vw] py-24">
+      <div
+        class="font-mono text-[0.7rem] tracking-[0.4em] text-accent-blue uppercase mb-2"
+      ></div>
+      <div
+        class="font-heading text-[clamp(1.8rem,3.5vw,2.8rem)] font-bold text-text-dark mb-2 reveal"
+      >
+        Let's Connect
+      </div>
+      <div
+        class="font-mono text-[0.85rem] tracking-[0.1em] text-text-light mb-4 reveal"
+      >
+        Let's build something amazing together.
+      </div>
+      <div class="section-line"></div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
+        <div class="reveal">
+          <p class="text-[0.9rem] text-text-mid leading-[1.8]">
+            I'm available for academic collaborations, project discussions, and
+            opportunities in development and ML.
+          </p>
+          <div class="flex gap-4 mt-8 mb-8">
+            <a
+              href="https://www.linkedin.com/in/warisaahmed/"
+              class="clip-social w-11 h-11 border border-[rgba(0,119,204,0.2)] flex items-center justify-center text-text-mid text-[0.9rem] transition-all duration-300 cursor-none no-underline hover:border-accent-blue hover:text-accent-blue hover:shadow-[0_4px_16px_rgba(0,119,204,0.15)] hover:bg-[rgba(0,119,204,0.05)]"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+            <a
+              href="https://github.com/aisraw"
+              class="clip-social w-11 h-11 border border-[rgba(0,119,204,0.2)] flex items-center justify-center text-text-mid text-[0.9rem] transition-all duration-300 cursor-none no-underline hover:border-accent-blue hover:text-accent-blue hover:shadow-[0_4px_16px_rgba(0,119,204,0.15)] hover:bg-[rgba(0,119,204,0.05)]"
+              ><i class="fab fa-github"></i
+            ></a>
+            <a
+              href="https://www.instagram.com/warisa_ahmed_/"
+              class="clip-social w-11 h-11 border border-[rgba(0,119,204,0.2)] flex items-center justify-center text-text-mid text-[0.9rem] transition-all duration-300 cursor-none no-underline hover:border-accent-blue hover:text-accent-blue hover:shadow-[0_4px_16px_rgba(0,119,204,0.15)] hover:bg-[rgba(0,119,204,0.05)]"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a
+              href="https://x.com/AhmedWarisa"
+              class="clip-social w-11 h-11 border border-[rgba(0,119,204,0.2)] flex items-center justify-center text-text-mid text-[0.9rem] transition-all duration-300 cursor-none no-underline hover:border-accent-blue hover:text-accent-blue hover:shadow-[0_4px_16px_rgba(0,119,204,0.15)] hover:bg-[rgba(0,119,204,0.05)]"
+              ><i class="fab fa-twitter"></i
+            ></a>
+            <a
+              href="https://www.facebook.com/warisa.ahmed.10/"
+              class="clip-social w-11 h-11 border border-[rgba(0,119,204,0.2)] flex items-center justify-center text-text-mid text-[0.9rem] transition-all duration-300 cursor-none no-underline hover:border-accent-blue hover:text-accent-blue hover:shadow-[0_4px_16px_rgba(0,119,204,0.15)] hover:bg-[rgba(0,119,204,0.05)]"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+          </div>
+          <div class="flex flex-col gap-4">
+            <div class="flex gap-4 items-baseline font-mono text-[0.8rem]">
+              <span class="text-text-light min-w-[90px]">Email</span
+              ><span class="text-accent-blue">warisa@gmail.com</span>
+            </div>
+            <div class="flex gap-4 items-baseline font-mono text-[0.8rem]">
+              <span class="text-text-light min-w-[90px]">Location</span
+              ><span class="text-text-dark">Chittagong, Bangladesh</span>
+            </div>
+          </div>
+        </div>
+        <div class="reveal">
+          <form class="flex flex-col gap-5" onsubmit="return false;">
+            <div>
+              <input
+                type="text"
+                placeholder="Your name"
+                class="clip-parallelogram-sm w-full bg-[rgba(255,255,255,0.9)] border-[1.5px] border-[rgba(0,119,204,0.15)] text-text-dark font-mono text-[0.85rem] px-5 py-4 outline-none transition-all duration-300 placeholder-[#b0bcc8] focus:border-accent-blue focus:shadow-[0_0_15px_rgba(0,119,204,0.08)]"
+              />
+            </div>
+            <div>
+              <input
+                type="email"
+                placeholder="Your email"
+                class="clip-parallelogram-sm w-full bg-[rgba(255,255,255,0.9)] border-[1.5px] border-[rgba(0,119,204,0.15)] text-text-dark font-mono text-[0.85rem] px-5 py-4 outline-none transition-all duration-300 placeholder-[#b0bcc8] focus:border-accent-blue focus:shadow-[0_0_15px_rgba(0,119,204,0.08)]"
+              />
+            </div>
+            <div>
+              <textarea
+                rows="5"
+                placeholder="Message"
+                class="clip-parallelogram-sm w-full bg-[rgba(255,255,255,0.9)] border-[1.5px] border-[rgba(0,119,204,0.15)] text-text-dark font-mono text-[0.85rem] px-5 py-4 outline-none transition-all duration-300 placeholder-[#b0bcc8] resize-none focus:border-accent-blue focus:shadow-[0_0_15px_rgba(0,119,204,0.08)]"
+              ></textarea>
+            </div>
+            <button
+              type="submit"
+              class="clip-parallelogram self-start font-mono text-[0.8rem] tracking-[0.15em] px-[1.8rem] py-[0.75rem] bg-accent-orange text-white font-bold border-none cursor-none uppercase transition-all duration-300 hover:bg-accent-blue hover:shadow-[0_4px_20px_rgba(0,119,204,0.25)]"
+            >
+              <i class="fas fa-paper-plane"></i> &nbsp;Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+   <footer class="reveal mt-24 px-[8vw] py-8 flex justify-between items-center flex-wrap bg-[rgba(240,245,250,0.72)] border-t border-[rgba(0,119,204,0.12)] backdrop-blur-xl relative z-[2]">
+    <div>
+      <p class="font-mono text-[0.72rem] tracking-[0.14em] uppercase text-text-light">
+        © 2026
+        <span class="relative mx-1 inline-block">
+          <span class="brand-letter text-accent-orange">A</span><span class="brand-letter text-accent-blue">h</span><span class="brand-letter text-accent-orange">m</span><span class="brand-letter text-accent-blue">e</span><span class="brand-letter text-accent-orange">d</span><span class="brand-letter inline-block w-[0.4rem]"> </span><span class="brand-letter text-accent-orange">W</span><span class="brand-letter text-accent-blue">a</span><span class="brand-letter text-accent-orange">r</span><span class="brand-letter text-accent-blue">i</span><span class="brand-letter text-accent-orange">s</span><span class="brand-letter text-accent-blue">a</span>
+        </span>
+        . All rights reserved.
+      </p>
+    </div>
+    <div>
+      <p class="font-mono text-[0.72rem] tracking-[0.14em] uppercase text-text-light">Designed in Figma <span>◆</span> Developed with Tailwind CSS</p>
+    </div>
+  </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
